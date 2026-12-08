@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143b3c">
+  <title>每日八題數學</title>
+  <link rel="stylesheet" href="daily-math.css">
+  <script src="daily-math-topics.js" defer></script>
+  <script src="daily-math.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="home" href="index.html"><span aria-hidden="true">←</span> <span data-zhuyin>回首頁</span></a>
+      <div class="intro">
+        <p class="range" data-zhuyin>小一到小二上</p>
+        <h1 data-zhuyin>每日八題數學</h1>
+      </div>
+      <div class="symbols" aria-hidden="true"><span>＋</span><span>−</span><span>×</span></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="workbook" aria-labelledby="topic">
+      <header class="workbook-head">
+        <div>
+          <p class="day-line"><span id="day-number"></span><time id="date"></time></p>
+          <h2 id="topic"></h2>
+        </div>
+        <nav aria-label="選擇練習日期">
+          <button id="previous" class="step" type="button" aria-label="前一天">‹</button>
+          <button id="today" type="button" data-zhuyin>今天</button>
+          <button id="next" class="step" type="button" aria-label="後一天">›</button>
+        </nav>
+      </header>
+      <form id="practice" novalidate>
+        <ol id="questions" class="questions"></ol>
+        <div class="actions">
+          <button class="check" type="submit" data-zhuyin>檢查答案</button>
+          <p id="result" role="status" data-zhuyin>請作答</p>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
